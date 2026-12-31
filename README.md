@@ -14,3 +14,17 @@ How to Run
 Compile and run main.c using a C compiler.
 Author
 Lakshabii G R
+
+Day 7 – New Feature
+
+New Feature: Pass / Fail Status
+
+I am adding a Pass / Fail feature to my Student Mark Calculator.
+
+The program will check the student's average marks.
+
+If the average is 50 or above, it displays PASS.
+
+If the average is below 50, it displays FAIL.
+
+This feature makes my project more useful.
