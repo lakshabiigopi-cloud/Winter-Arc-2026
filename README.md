@@ -11,7 +11,7 @@ Displays grade.
 Language
 C Programming
 How to Run
-Compile and run main.c using a C compiler.
+Compile and run simple_calculator.c using a C compiler.
 Author
 Lakshabii G R
 
