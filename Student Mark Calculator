@@ -23,6 +23,10 @@ int main() {
         printf("Grade C");
     else
         printf("Grade D");
+    if (average >= 50)
+    printf("\nPASS");
+   else
+    printf("\nFAIL");
 
-    return 0;
+    return 0; 
 }
