@@ -29,7 +29,7 @@ If the average is below 50, it displays FAIL.
 
 This feature makes my project more useful.
 
-Day 7 – Second Project
+Build a Second Project - Simple Calculator 
 
 Project Name: Simple Calculator
 
